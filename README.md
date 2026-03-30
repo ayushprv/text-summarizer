@@ -167,6 +167,6 @@ Display summary
 
 ## Notes
 
-This was built as a course submission to demonstrate basic NLP concepts — tokenization, stopword filtering, and TF-IDF — using only standard Python libraries. It's not trying to compete with transformer-based summarizers; the goal was to keep it readable and straightforward.
+This was built as a course submission to demonstrate basic NLP concepts tokenization, stopword filtering, and TF-IDF — using only standard Python libraries. It's not trying to compete with transformer-based summarizers; the goal was to keep it readable and straightforward.
 
 Works best on informational text (news articles, essays, documentation). Results on conversational or poetic text will vary.
