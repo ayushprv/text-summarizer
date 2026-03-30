@@ -1,0 +1,7 @@
+scikit-learn>=1.0.0
+numpy>=1.21.0
+
+# Optional: NLTK provides better sentence splitting (handles abbreviations)
+# If installed, it will be used automatically. Run once after install:
+#   python -c "import nltk; nltk.download('punkt_tab'); nltk.download('stopwords')"
+nltk>=3.7
